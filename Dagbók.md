@@ -3,4 +3,6 @@
 ## 20.04.2018 (Föstudagur: Ingvar Vigfússon.)
 ## Grindin fyrir ISP uppsett, byrjaður að setja upp tvo af routerunum.
 ## 24.04.2018 (Þriðjudagur: Ingvar Vigfússon.)
-## Settu upp DNS og http server og byrjaður í ip route
+## Setti upp DNS og http server og byrjaður í ip route
+## 27.4.2018 (Föstudagur: Ingvar Vigfússon.)
+## ADSL router, switch og server allt ad virka. buinn ad gera ip route til ad haegt er ad pinga allt nema wireless routerana sem eru ekki settir upp. 
