@@ -6,3 +6,5 @@
 ## Setti upp DNS og http server og byrjaður í ip route
 ## 27.4.2018 (Föstudagur: Ingvar Vigfússon.)
 ## ADSL router, switch og server allt ad virka. buinn ad gera ip route til ad haegt er ad pinga allt nema wireless routerana sem eru ekki settir upp. 
+## 04.05.2018 (Föstudagur: Ingvar Vigfússon.)
+## Allt sett upp fyrir utan DHCP fyrir ADSL, ADSL wireless routerinn og heimilin.
