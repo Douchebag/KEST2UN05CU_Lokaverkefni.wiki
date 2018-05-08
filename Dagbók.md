@@ -10,3 +10,5 @@
 ## Allt sett upp fyrir utan DHCP fyrir ADSL, ADSL wireless routerinn og heimilin.
 ### 06.05.2018 (Sunnudagur: Ingvar Vigfússon.)
 ## DHCP server settur upp, ADSL WR settur upp og heimilin sett up.
+### 08.05.2018 (Sunnudagur: Ingvar Vigfússon.)
+## Heimilis Router-ar settir upp rétt og getur núna komist á heimilis server-ana frá internetinu. ssh sett upp.
